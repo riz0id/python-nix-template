@@ -1,0 +1,9 @@
+{
+
+  "python.analysis.extraPaths": [
+  ],
+  "[python]": {
+    "editor.tabSize": 4,
+    "editor.indentSize": 4,
+  }
+}
